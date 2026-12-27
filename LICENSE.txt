@@ -1,0 +1,26 @@
+Swarminal licence
+
+Copyright (c) 2026 the maker of Swarminal. All rights reserved.
+
+Swarminal is free to use, but it is not open source.
+
+You may
+- install and use Swarminal on as many of your own devices as you like, at home and at work, at no cost;
+- share the link to Swarminal's official download page.
+
+Your projects stay yours
+Nothing in this licence gives anyone a claim to the projects, files and commands you work with.
+
+Without written permission you may not
+- sell, rent or sublicense Swarminal itself, or publish copies of it somewhere else;
+- change Swarminal itself, or publish another program made from it;
+- take Swarminal apart to get at its source code, except where the law allows this whatever a licence says;
+- use Swarminal's name or icon for another product.
+
+Parts made by others
+Swarminal contains programs made by others. They keep their own licences, and nothing here limits the rights those
+licences give you. They are listed in THIRD-PARTY.txt, which is installed with the program and is also on the release page.
+
+No warranty
+Swarminal is provided as it is, without any warranty. As far as the law allows, its maker is not
+liable for damage that comes from using it or from not being able to use it.
