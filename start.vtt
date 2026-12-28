@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.825
+Starting takes a moment. Pick your project folder.
+
+00:00:04.574 --> 00:00:07.149
+Choose how many terminals you want.
+
+00:00:08.056 --> 00:00:12.881
+Then say what runs in each one: Claude Code, Codex, or a plain shell.
+
+00:00:15.504 --> 00:00:18.779
+Open the session, and they all start at once.

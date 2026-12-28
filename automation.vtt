@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.575
+Let the work move on by itself. When one agent is done, the next step starts.
+
+00:00:06.599 --> 00:00:09.274
+Here, the developer writes the code.
+
+00:00:11.166 --> 00:00:13.416
+You allow the tests to run.
+
+00:00:13.840 --> 00:00:17.640
+They fail, so the error goes straight back to the developer.
+
+00:00:18.132 --> 00:00:22.032
+It's fixed, and tested again. You only stepped in once.
