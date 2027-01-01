@@ -23,7 +23,7 @@ Run your coding agents side by side in real terminals, and see which one needs y
 To check a download, compare it with `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash .\Swarminal-Setup-90.1.0.exe
+Get-FileHash .\Swarminal-Setup-90.1.1.exe
 ```
 
 ## Licence
